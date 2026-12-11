@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manajemen Nilai | Chaniel Siregar</title>
+<link rel="stylesheet" href="assets/css/tailwind.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/layout.js" defer></script>
+<script src="assets/js/grade.js" defer></script>
+</head>
+<body class="bg-chalk text-ink font-sans min-h-screen flex flex-col">
+<header id="site-header" class="bg-court sticky top-0 z-10 shadow-md"></header>
+<main class="flex-1 mx-auto w-full max-w-5xl px-4 py-10">
+<h1 class="text-4xl font-extrabold text-ink">Sistem Manajemen Nilai Siswa</h1>
+<div class="mt-8 grid gap-8 lg:grid-cols-2">
+  <form id="gradeForm" novalidate class="rounded-2xl bg-white p-6 shadow">
+    <div id="gradeFields" class="grid gap-x-4 sm:grid-cols-2"></div>
+    <p id="gradeMsg" role="alert" class="mt-2 min-h-[1.5rem] text-sm font-semibold"></p>
+    <div class="mt-3 flex flex-wrap gap-3">
+      <button type="submit" class="rounded-lg bg-court px-5 py-2.5 font-semibold text-white hover:bg-ink transition-colors">Hitung Nilai</button>
+      <button type="button" id="resetBtn" class="rounded-lg border border-ink/15 bg-white px-5 py-2.5 font-semibold text-ink hover:bg-court hover:text-white transition-colors">Reset</button>
+    </div>
+  </form>
+  <div>
+    <section id="report" class="hidden rounded-2xl border-2 border-green-400 bg-green-50 p-6" aria-live="polite"></section>
+    <section class="mt-6 rounded-2xl bg-white p-6 shadow">
+      <h2 class="text-lg font-bold text-ink">Riwayat Perhitungan</h2>
+      <ul id="history" class="mt-3 space-y-2 text-sm"><li id="emptyHistory" class="text-ink/60">belum ada perhitungan</li></ul>
+    </section>
+  </div>
+</div>
+</main>
+<footer id="site-footer" class="bg-white border-t border-ink/10 text-ink/70 text-sm text-center py-6 px-4"></footer>
+</body>
+</html>

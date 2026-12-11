@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda | Chaniel Siregar</title>
+<link rel="stylesheet" href="assets/css/tailwind.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/layout.js" defer></script>
+</head>
+<body class="bg-chalk text-ink font-sans min-h-screen flex flex-col">
+<header id="site-header" class="bg-court sticky top-0 z-10 shadow-md"></header>
+<main class="flex-1 mx-auto w-full max-w-5xl px-4 py-10">
+<section class="grid md:grid-cols-2 gap-10 items-center py-6 md:py-12">
+  <div>
+    <p class="text-sm font-semibold uppercase tracking-wide text-court">Sistem Informasi</p>
+    <h1 class="mt-2 text-4xl sm:text-5xl font-extrabold text-ink leading-tight">Chaniel Siregar</h1>
+    <p class="mt-4 max-w-prose text-lg leading-relaxed text-ink/80">Halo semuanya, saya mahasiswa Sistem Informasi di Universitas Advent Indonesia. Saya sedang belajar membuat website, program Java, dan database, dan bercita-cita menjadi pengembang web.</p>
+    <div class="mt-7 flex flex-wrap gap-3">
+      <a href="portfolio.html" class="rounded-lg bg-court px-6 py-3 font-semibold text-white shadow-sm hover:bg-[#09664F] transition-colors">Lihat Portofolio</a>
+      <a href="about.html" class="rounded-lg border border-ink/15 bg-white px-6 py-3 font-semibold text-ink hover:bg-chalk transition-colors">Tentang Saya</a>
+    </div>
+  </div>
+  <img src="assets/images/photo.jpg" onerror="this.onerror=null;this.src='assets/images/placeholder.svg'" alt="Foto Chaniel Siregar" class="w-full aspect-[4/3] object-cover rounded-2xl shadow-lg">
+</section>
+<section class="mt-16">
+  <h2 class="text-2xl font-extrabold text-ink">Bidang yang Saya Tekuni</h2>
+  <p class="mt-1 text-sm">Tiga hal yang sedang saya pelajari dan praktikkan.</p>
+  <div class="mt-5 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <article class="rounded-2xl bg-white p-5 shadow border border-ink/10"><h3 class="font-bold text-lg">Pengembangan Web</h3><p class="mt-2 text-sm leading-relaxed">HTML, CSS, JavaScript, dan  untuk membuat halaman yang rapi di HP maupun laptop.</p></article>
+    <article class="rounded-2xl bg-white p-5 shadow border border-ink/10"><h3 class="font-bold text-lg">Java dan PBO</h3><p class="mt-2 text-sm leading-relaxed">Membuat class, polimorfisme, dan menerapkan prinsip SOLID pada tugas praktikum.</p></article>
+    <article class="rounded-2xl bg-white p-5 shadow border border-ink/10 sm:col-span-2 lg:col-span-1"><h3 class="font-bold text-lg">Basis Data dan Struktur Data</h3><p class="mt-2 text-sm leading-relaxed">Query MySQL, serta linked list, queue, dan tree dengan C++.</p></article>
+  </div>
+</section>
+<section class="mt-16 rounded-2xl border border-ink/10 bg-white p-8">
+  <h2 class="text-2xl font-extrabold text-ink">Halaman Lainnya</h2>
+  <p class="mt-2 text-sm text-ink/70">Klik untuk langsung membuka halaman yang kamu mau.</p>
+  <div class="mt-5 flex flex-wrap gap-3">
+    <a href="grade.html" class="rounded-lg bg-court px-6 py-3 font-semibold text-white shadow-sm hover:bg-[#09664F] transition-colors">Manajemen Nilai</a>
+    <a href="registration.html" class="rounded-lg border border-ink/15 bg-white px-6 py-3 font-semibold text-ink hover:bg-chalk transition-colors">Pendaftaran</a>
+  </div>
+</section>
+</main>
+<footer id="site-footer" class="bg-white border-t border-ink/10 text-ink/70 text-sm text-center py-6 px-4"></footer>
+</body>
+</html>
